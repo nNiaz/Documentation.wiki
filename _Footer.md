@@ -1,1 +1,1 @@
-My footer
+Page | 1
